@@ -48,6 +48,11 @@ Each tool is self-contained in its own folder. Click into the linked PR for inst
 
 Each tool is MIT-licensed. Free to use, modify, and ship in commercial products.
 
+
 ---
+
+## ☕ Support my work
+
+If any of these tools saved you time, [buy me a coffee on Ko-fi](https://ko-fi.com/trigger68510) — every contribution goes directly into building more free open-source tools.
 
 Built by [Dante (@TriggerXZ)](https://github.com/TriggerXZ) with the help of an AI agent.
